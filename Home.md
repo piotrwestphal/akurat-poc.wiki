@@ -1,3 +1,4 @@
 Welcome to the akurat wiki!
 [link text](README.md "ALT TEXT")
 [[https://github.com/piotrwestphal/akurat/README.md|alt=boomboom]]
+[[test.png]]
