@@ -5,3 +5,4 @@ Welcome to the akurat wiki!
 [[/diagram/test]]
 <img src="test.png">
 ![Kingboo Architecture Implementation](test.png "Architecture implementation")
+[[https://github.com/piotrwestphal/akurat/blob/main/test.png|alt=octocat]]
